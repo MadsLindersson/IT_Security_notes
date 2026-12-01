@@ -4,6 +4,4 @@
 > 
 > En firewall er utrolig vigtig at have, for ellers ville det være muligt for alle at komme ind på et internt netværk. 
 
-
-
 ![[Statefull firewall vs Stateless firewall]]
