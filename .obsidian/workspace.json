@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -219,19 +219,22 @@
       "homework-manager:Open homework": false
     }
   },
-  "active": "57051ca63cbcfb22",
+  "active": "a8aa864e809f8d9b",
   "lastOpenFiles": [
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203091716.png",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203090943.png",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203090810.png",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203090717.png",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203090545.png",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203085028.png",
-    "00_1_semester/03_System_Security/Mandatories/10/10.md",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203113845.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203113630.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203103648.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203103358.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203102309.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203102306 1.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203102306.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203101108.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203101030.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203095504.png",
+    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261203094614.png",
     "00_1_semester/03_System_Security/Mandatories/11/11.2.md",
+    "00_1_semester/03_System_Security/Mandatories/10/10.md",
     "00_1_semester/03_System_Security/Mandatories/11/11.3.md",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261202115702.png",
-    "00_1_semester/03_System_Security/Mandatories/11/Attachments/Pasted image 20261202115656.png",
     "00_1_semester/03_System_Security/Mandatories/11/Attachments",
     "00_1_semester/03_System_Security/Mandatories/11/11.md",
     "00_1_semester/03_System_Security/Mandatories/10/10.2.md",
@@ -248,12 +251,9 @@
     "00_1_semester/05_Kryptography/Exam/Symmetric_Encryption/Symmetric Encryption - ideer til slides.md",
     "00_1_semester/05_Kryptography/Exam/Hashing/Hashing - ideer til slides.md",
     "00_1_semester/05_Kryptography/Exam/Hybrid_Encryption/Hybrid Encryption - ideer til slides.md",
-    "00_1_semester/05_Kryptography/Exam/Hybrid_Encryption/Attachments/Pasted image 20261126102106.png",
     "00_1_semester/05_Kryptography/Exam/Hybrid_Encryption/Attachments",
     "00_1_semester/05_Kryptography/Exam/Asymmetric_Encryption/Asymmetric Encryption - ideer til slides.md",
-    "00_1_semester/05_Kryptography/Exam/Asymmetric_Encryption/Attachments/Pasted image 20261126101957.png",
     "00_1_semester/05_Kryptography/Exam/Asymmetric_Encryption/Attachments",
-    "00_1_semester/05_Kryptography/Exam/Symmetric_Encryption/Attachments/Pasted image 20261126101936.png",
     "00_1_semester/05_Kryptography/Exam/Symmetric_Encryption/Attachments",
     "00_1_semester/05_Kryptography/Exam/Hybrid_Encryption",
     "00_1_semester/05_Kryptography/Exam/Hashing",
